@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Chicken Biryani",
+    "description": "Aromatic rice cooked with chicken and spices.",
+    "prepTime": 45,
+    "rating": 4.8
+  },
+  {
+    "id": 2,
+    "title": "Beef Burger",
+    "description": "Juicy beef patty with fresh vegetables.",
+    "prepTime": 25,
+    "rating": 4.5
+  },
+  {
+    "id": 3,
+    "title": "Chicken Pasta",
+    "description": "Creamy pasta with chicken and herbs.",
+    "prepTime": 30,
+    "rating": 4.6
+  },
+  {
+    "id": 4,
+    "title": "Vegetable Fried Rice",
+    "description": "Stir-fried rice with mixed vegetables.",
+    "prepTime": 20,
+    "rating": 4.3
+  },
+  {
+    "id": 5,
+    "title": "Chocolate Cake",
+    "description": "Soft chocolate cake with rich cocoa flavour.",
+    "prepTime": 60,
+    "rating": 4.9
+  },
+  {
+    "id": 6,
+    "title": "Mango Smoothie",
+    "description": "Refreshing smoothie made with ripe mangoes.",
+    "prepTime": 10,
+    "rating": 4.7
+  }
+]
